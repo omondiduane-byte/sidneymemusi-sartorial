@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SidneyMemusi Sartorial — Afro-futuristic bespoke tailoring. Suits cut for the future, rooted in heritage." />
+    <title>SidneyMemusi Sartorial — Bespoke Afro-Futuristic Tailoring</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a1630'/%3E%3Cpath d='M16 6l7 4v12l-7 4-7-4V10z' fill='none' stroke='%23bcd3ff' stroke-width='1.6'/%3E%3Cpath d='M16 11v10M12 13.5v5M20 13.5v5' stroke='%23bcd3ff' stroke-width='1.4'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Static form declarations so Netlify Forms registers the endpoints at build
+         time. The React UI submits URL-encoded bodies to these same form names. -->
+    <form name="fitting" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
+      <input type="text" name="bot-field" />
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="garment" />
+      <input type="text" name="date" />
+      <textarea name="notes"></textarea>
+    </form>
+    <form name="newsletter" data-netlify="true" hidden aria-hidden="true">
+      <input type="email" name="email" />
+    </form>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

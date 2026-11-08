@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Single-page site navigated by in-page anchors; no client-side routes to rewrite.
+# Netlify Forms handles POST submissions to the "fitting" and "newsletter" forms
+# declared in index.html and persists them in the site's Forms dashboard.
